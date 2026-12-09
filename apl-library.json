@@ -1,20 +1,20 @@
 {
-  "name": "pyclibrary",
-  "package": "pyclibrary",
-  "version": "1.0.0",
-  "title": "مكتبة pyclibrary — مكتبة pyclibrary للغة APL للغة APL",
-  "description": "مكتبة pyclibrary للغة APL. كلمات عربية للغة APL تلف حزمة pyclibrary.",
-  "entry": "pyclibrary_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyclibrary"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyclibrary"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyclibrary"
+ "name": "pyclibrary",
+ "package": "pyclibrary",
+ "version": "1.0.0",
+ "title": "مكتبة pyclibrary للغة APL",
+ "description": "مكتبة pyclibrary للغة APL. كلمات عربية للغة APL تلف حزمة pyclibrary.",
+ "entry": "pyclibrary_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyclibrary"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyclibrary"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyclibrary"
 }
